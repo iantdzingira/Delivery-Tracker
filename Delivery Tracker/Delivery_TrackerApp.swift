@@ -6,12 +6,14 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct Delivery_TrackerApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RoutesListView()
         }
+        .modelContainer(for: [Route.self, Stop.self, Parcel.self, FarmingInput.self])
     }
 }
