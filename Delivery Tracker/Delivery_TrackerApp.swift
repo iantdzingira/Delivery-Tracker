@@ -23,12 +23,8 @@ struct Delivery_TrackerApp: App {
 
     var body: some Scene {
         WindowGroup {
-            if onboardingComplete {
-               
-                RoutesListView()
-                    .modelContainer(modelContainer)             } else {
-                OnboardingView()
-            }
+            RoutesListView()
         }
+        .modelContainer(for: [Route.self, Stop.self, Parcel.self, FarmingInput.self])
     }
 }
