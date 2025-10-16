@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		8417ADED2E9D21BA00C1D1AB /* Delivery Tracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Delivery Tracker.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8417ADED2E9D21BA00C1D1AB /* LogiSwiftApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LogiSwiftApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		8417ADEF2E9D21BA00C1D1AB /* Delivery Tracker */ = {
+		8417ADEF2E9D21BA00C1D1AB /* LogiSwiftApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Delivery Tracker";
+			path = LogiSwiftApp;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		8417ADE42E9D21BA00C1D1AB = {
 			isa = PBXGroup;
 			children = (
-				8417ADEF2E9D21BA00C1D1AB /* Delivery Tracker */,
+				8417ADEF2E9D21BA00C1D1AB /* LogiSwiftApp */,
 				8417ADEE2E9D21BA00C1D1AB /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		8417ADEE2E9D21BA00C1D1AB /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				8417ADED2E9D21BA00C1D1AB /* Delivery Tracker.app */,
+				8417ADED2E9D21BA00C1D1AB /* LogiSwiftApp.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		8417ADEC2E9D21BA00C1D1AB /* Delivery Tracker */ = {
+		8417ADEC2E9D21BA00C1D1AB /* LogiSwiftApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8417ADF82E9D21BD00C1D1AB /* Build configuration list for PBXNativeTarget "Delivery Tracker" */;
+			buildConfigurationList = 8417ADF82E9D21BD00C1D1AB /* Build configuration list for PBXNativeTarget "LogiSwiftApp" */;
 			buildPhases = (
 				8417ADE92E9D21BA00C1D1AB /* Sources */,
 				8417ADEA2E9D21BA00C1D1AB /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				8417ADEF2E9D21BA00C1D1AB /* Delivery Tracker */,
+				8417ADEF2E9D21BA00C1D1AB /* LogiSwiftApp */,
 			);
-			name = "Delivery Tracker";
+			name = LogiSwiftApp;
 			packageProductDependencies = (
 			);
 			productName = "Delivery Tracker";
-			productReference = 8417ADED2E9D21BA00C1D1AB /* Delivery Tracker.app */;
+			productReference = 8417ADED2E9D21BA00C1D1AB /* LogiSwiftApp.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 8417ADE82E9D21BA00C1D1AB /* Build configuration list for PBXProject "Delivery Tracker" */;
+			buildConfigurationList = 8417ADE82E9D21BA00C1D1AB /* Build configuration list for PBXProject "LogiSwiftApp" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				8417ADEC2E9D21BA00C1D1AB /* Delivery Tracker */,
+				8417ADEC2E9D21BA00C1D1AB /* LogiSwiftApp */,
 			);
 		};
 /* End PBXProject section */
@@ -253,6 +253,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = LogiSwiftApp;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -284,6 +285,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = LogiSwiftApp;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -309,7 +311,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		8417ADE82E9D21BA00C1D1AB /* Build configuration list for PBXProject "Delivery Tracker" */ = {
+		8417ADE82E9D21BA00C1D1AB /* Build configuration list for PBXProject "LogiSwiftApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8417ADF62E9D21BD00C1D1AB /* Debug */,
@@ -318,7 +320,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8417ADF82E9D21BD00C1D1AB /* Build configuration list for PBXNativeTarget "Delivery Tracker" */ = {
+		8417ADF82E9D21BD00C1D1AB /* Build configuration list for PBXNativeTarget "LogiSwiftApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8417ADF92E9D21BD00C1D1AB /* Debug */,

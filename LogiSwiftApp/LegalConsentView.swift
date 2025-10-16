@@ -10,8 +10,8 @@ import SwiftUI
 
 struct LegalConsentView: View {
     @State private var agreedToTerms: Bool = false
-    @Binding var onboardingComplete: Bool // Binding to mark onboarding as done
-
+    @Binding var onboardingComplete: Bool
+    
     var body: some View {
         ZStack {
             Color.backgroundPrimary.ignoresSafeArea()
@@ -23,7 +23,11 @@ struct LegalConsentView: View {
             .ignoresSafeArea()
             
             VStack(spacing: 30) {
-                Spacer()
+                
+                Image("LogiSwift")
+                    .resizable()
+                    .aspectRatio(contentMode: .fit)
+                    .frame(width: 300, height: 300)
                 
                 VStack(alignment: .leading, spacing: 20) {
                     Text("By clicking the checkmark, you agree to the LogiSwift Terms & Conditions and Privacy Policy. You consent to the collection and use of your data for service functionality, delivery tracking, and app improvement. LogiSwift ensures your information is handled securely and will never be shared with unauthorized parties.")
@@ -52,11 +56,9 @@ struct LegalConsentView: View {
                 }
                 .padding(.horizontal, 20)
                 
-                // Continue Button
                 Button {
                     if agreedToTerms {
-                        onboardingComplete = true // Mark onboarding as complete
-                        // Additional logic to navigate to the main app goes here
+                        onboardingComplete = true
                     }
                 } label: {
                     Text("Continue")
@@ -71,9 +73,10 @@ struct LegalConsentView: View {
                 }
                 .disabled(!agreedToTerms) // Disable button until terms are agreed
                 .padding(.horizontal, 20)
-                
                 Spacer()
             }
+            
+            Spacer(minLength: 300)
             .padding(.horizontal)
             .padding(.top, 50)
         }
