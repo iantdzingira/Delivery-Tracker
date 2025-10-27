@@ -25,44 +25,33 @@ struct OnboardingView: View {
     
     var body: some View {
         ZStack {
-            backgroundColor
+            Color(.systemBackground)
                 .ignoresSafeArea()
             
             VStack(spacing: 0) {
-  
                 TabView(selection: $currentPage) {
                     WelcomeView(currentPage: $currentPage)
                         .tag(0)
-                    
+                        
                     ThemeSelectionView()
                         .tag(1)
-                    
+                        
                     UserDetailsView(onboardingComplete: $onboardingComplete, currentPage: $currentPage)
                         .tag(2)
-                    
+                        
                     LegalConsentView(onboardingComplete: $onboardingComplete)
                         .tag(3)
                 }
                 .tabViewStyle(.page(indexDisplayMode: .never))
                 .ignoresSafeArea()
                 .animation(.easeInOut(duration: pageTransitionDuration), value: currentPage)
-                
+                    
                 pageIndicator
-                    .padding(.bottom, 20)
+                    .padding(.bottom, 40)
                     .padding(.horizontal)
             }
         }
         .preferredColorScheme(effectiveColorScheme)
-    }
-    
-    private var backgroundColor: some View {
-        Group {
-            if effectiveColorScheme == .dark {
-                Color(.systemBackground)
-            } else {
-                Color(.systemGroupedBackground)
-            }
-        }
     }
     
     private var pageIndicator: some View {
@@ -95,8 +84,6 @@ struct OnboardingView: View {
     }
 }
 
-// MARK: - Page Indicator Dot Component
-
 struct PageIndicatorDot: View {
     let isSelected: Bool
     let index: Int
@@ -104,7 +91,7 @@ struct PageIndicatorDot: View {
     
     var body: some View {
         Capsule()
-            .fill(fillColor)
+            .fill(isSelected ? .blue : .gray.opacity(0.4))
             .frame(width: isSelected ? 24 : 8, height: 8)
             .onTapGesture {
                 withAnimation(.easeInOut(duration: 0.3)) {
@@ -115,22 +102,9 @@ struct PageIndicatorDot: View {
             .accessibilityLabel("Page \(index + 1)")
             .accessibilityAddTraits(isSelected ? .isSelected : [])
             .accessibilityHint("Double tap to navigate to this page")
-            .offset(x: 0, y: 30)
-    }
-    
-    private var fillColor: Color {
-        isSelected ? Color.logiSwiftAccent : Color.textSecondary.opacity(0.4)
     }
 }
 
-extension AnyTransition {
-    static var onboardingTransition: AnyTransition {
-        .asymmetric(
-            insertion: .opacity.combined(with: .scale(scale: 0.95)),
-            removal: .opacity.combined(with: .scale(scale: 1.05))
-        )
-    }
-}
-#Preview {
+#Preview{
     OnboardingView()
 }

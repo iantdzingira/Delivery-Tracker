@@ -9,6 +9,7 @@ import SwiftData
 
 @main
 struct LogiSwiftApp: App {
+  
     @AppStorage("onboardingComplete") var onboardingComplete: Bool = false
     @AppStorage("appTheme") var appTheme: String = "light"
     @Environment(\.colorScheme) var systemColorScheme
@@ -33,8 +34,15 @@ struct LogiSwiftApp: App {
     var body: some Scene {
         WindowGroup {
             Group {
+                if onboardingComplete {
+       
+                    MainTabView()
+                } else {
+          
                     OnboardingView()
+                }
             }
+      
             .preferredColorScheme(effectiveColorScheme)
         }
         .modelContainer(modelContainer)
